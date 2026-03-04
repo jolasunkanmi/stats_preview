@@ -1,0 +1,108 @@
+@import url(https://fonts.google.com/specimen/Inter);
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+}
+body{
+    display: flex;
+    background-color: hsl(233, 47%, 7%);
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    margin: 30px auto;
+    width: 360px;
+    max-height: 950px;
+    background-color: hsl(244, 37%, 16%);
+    
+}
+.picture {
+    background-image: url("./image-header-desktop.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 360px;
+    height:250px;
+    margin-bottom: 40px;
+
+}
+.color{
+    background-color: hsl(277, 64%, 61%);
+    opacity: 0.4;
+    width: 360px;
+    height:250px;
+   
+}
+.text{
+    display: flex;
+    flex-direction: column;
+    margin: 10px auto;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 250px;
+}
+.highlight{
+    font-size: 18pt;
+    color: hsl(0, 0%, 100%);
+    margin-bottom: 20px;
+}
+.highlight span{
+    color:  hsl(277, 64%, 61%);
+}
+#para{
+    font-size: 14px;
+    color: hsla(0, 0%, 100%, 0.75);
+    line-height: 1dm;
+    margin-bottom: 20px;
+}
+.rates{
+    display: flex;
+    flex-direction: column;
+}
+.stat{
+    color:hsla(0, 0%, 100%, 0.6);
+    margin-bottom: 20px;
+    font-size: 10px;
+    text-align: center;
+    justify-content: center;
+}
+
+.stat h2{
+    color: hsl(0, 0%, 100%);
+    text-indent: 10px;
+    font-size: 28px;
+    
+}
+@media (min-width:758px) {
+    .container{
+        width: 950px;
+        height: 360px;
+        flex-direction: row-reverse;
+    }
+    .picture{
+        flex: 1;
+        width: 40%;
+        height: 100%;
+    }
+    .color{
+        width: 100%;
+        height: 100%;
+    }
+    .text{
+        flex: 1;
+        padding: 60px;
+        text-align: left;
+
+
+    }
+    .rates{
+        flex-direction: row;
+        gap: 50px;
+        justify-items: space-between;
+        margin-top: 60px;
+    }
+}
